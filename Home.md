@@ -20,6 +20,7 @@ $ git push --set-upstream origin main
 ### CURRENT SITUATION AND ISSUES:
 - I want all three snapshots (images, hand data, array data) to simultaneously happen; all next in line must happen at the exact same moment.
     - I can perhaps provide this by putting all work done in updates inside a single object's update by getting the references of those objects via bulk object get of the scene (there existed such method in Unity Scripting SDK as far as I remember). 
+    - A helpful link can be found [here](https://www.youtube.com/watch?v=f5GvfZfy3yk).
 - I want to stick the text that explains the height to be reached per scene to the headset's right bottom corner. I want it to change per scene change and that is what is challenging because my previous attempt on this created run time error that blocked a recording script's action.
     - My first hypothesis is that if I hold a static class that holds a text for it and put it on the camera object, on each scene change (there was a script for it), I will call this script's static text and update it as I want which will then be apparent automatically since render is done from that spesific class.
 
