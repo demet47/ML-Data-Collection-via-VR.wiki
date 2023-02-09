@@ -18,10 +18,10 @@ $ git push --set-upstream origin main
 ```
 
 ### CURRENT SITUATION AND ISSUES:
-- I oriented ultraleap xr detector and vive camera such that their centers coincide. But now that I'm documenting, I realise I coincided it with the stable camera, the wrong one. The other camera is mobile (not sure if the tranformation is also changing, check)
-   - **recommendation:** could attach ultraleap detector to camera but it highly will create TONS of errors :(
-
-
+- I want all three snapshots (images, hand data, array data) to simultaneously happen; all next in line must happen at the exact same moment.
+    - I can perhaps provide this by putting all work done in updates inside a single object's update by getting the references of those objects via bulk object get of the scene (there existed such method in Unity Scripting SDK as far as I remember). 
+- I want to stick the text that explains the height to be reached per scene to the headset's right bottom corner. I want it to change per scene change and that is what is challenging because my previous attempt on this created run time error that blocked a recording script's action.
+    - My first hypothesis is that if I hold a static class that holds a text for it and put it on the camera object, on each scene change (there was a script for it), I will call this script's static text and update it as I want which will then be apparent automatically since render is done from that spesific class.
 
 ### SOLUTIONS TO COINCIDED PROBLEMS:
 - There was a problem with multiplication, it wasn't working as expected. It turned out that Time.realtimeSinceStartup returns double but I assign the value to a float variable.
